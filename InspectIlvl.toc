@@ -1,6 +1,6 @@
 # To know the version: /run print((select(4, GetBuildInfo())))
-## Interface: 110205
-## Version: 1.0.2
+## Interface: 120000
+## Version: 12.0.0
 ## Title: Inspect iLvl
 ## Category: Information
 ## Notes: Shows the iLvl in the inspect frame.
