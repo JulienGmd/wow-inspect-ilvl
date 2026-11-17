@@ -1,0 +1,11 @@
+## Interface: 120105
+## Title: Inspect iLvl
+## Notes: Shows the item level in the inspect frame.
+## Notes-frFR: Affiche le niveau d'objet dans la fenêtre d'inspection.
+## Author: Widzo
+## Version: @project-version@
+## X-Curse-Project-ID: 1092051
+## Category: Information
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+
+InspectIlvl.lua

@@ -1,0 +1,14 @@
+package-as: InspectIlvl
+
+move-folders:
+  InspectIlvl/InspectIlvl: InspectIlvl
+
+ignore:
+  - CLAUDE.md
+  - ROADMAP.md
+  - CURSEFORGE.md
+  - media
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
